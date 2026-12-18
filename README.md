@@ -9,7 +9,7 @@
 > **自动采集行业资讯 → 生成好看的 H5 简报（每条都能点「阅读原文」）→ 固定链接 → 每天准点推送到企业微信 / 飞书 / 个人微信群。**
 > 开源 · MIT · 白标：换掉名称、logo、配色，就是你自己公司的品牌简报。
 
-> **效果预览**：打开 [`docs/demo.html`](docs/demo.html) 即可看到完整的一期 H5 简报（在仓库 Settings → Pages 里开启 GitHub Pages 后，可直接用手机打开在线版）。
+> **在线预览**：<https://binggao2027.github.io/daily-industry-brief/> （完整的一期 H5 简报示例，手机电脑都能直接打开；也可以本地打开 [`docs/demo.html`](docs/demo.html)）。
 
 ## 它解决什么问题
 
@@ -149,7 +149,7 @@ daily-industry-brief/
 ├── examples/
 │   ├── items.example.json      # 一期完整示例数据
 │   └── items.example.md        # 对应的 Markdown 归档示例
-└── docs/                       # demo.html 演示页（完整一期 H5 示例）
+└── docs/                       # index.html（跳转页）+ demo.html 演示页（完整一期 H5 示例）
 ```
 
 工作区（运行后生成，已在 `.gitignore` 中）：`config.json`、`brand.json`、`digest/`（items / pages / archive / latest.json / 发送日志）。
