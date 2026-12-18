@@ -1,0 +1,17 @@
+{
+  "name": "每日行业简报",
+  "en": "DAILY INDUSTRY BRIEF",
+  "tagline": "每天 3 分钟，读懂今天的行业风向",
+  "logo": "",
+  "colors": {
+    "primary": "#3D5AFE",
+    "deep": "#141C4F",
+    "accent": "#FFB020",
+    "ink": "#0F172A",
+    "muted": "#5B6478",
+    "bg": "#F2F4FA",
+    "line": "#E6E9F2"
+  },
+  "footer_note": "本简报内容摘编自公开报道，版权归原作者及原媒体所有；信息仅供参考，不构成投资或医疗建议。",
+  "copyright": ""
+}

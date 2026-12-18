@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 480" width="1280" height="480" role="img" aria-label="每日行业简报 Daily Industry Brief">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1238"/>
+      <stop offset="0.55" stop-color="#1B2A8F"/>
+      <stop offset="1" stop-color="#3D5AFE"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B78FF"/>
+      <stop offset="1" stop-color="#16226A"/>
+    </linearGradient>
+    <linearGradient id="mini" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141C4F"/>
+      <stop offset="1" stop-color="#3D5AFE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8FA4FF" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8FA4FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="480" rx="26" fill="url(#bg)"/>
+  <circle cx="1080" cy="40" r="240" fill="url(#glow)"/>
+  <circle cx="1228" cy="70" r="150" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  <circle cx="1228" cy="70" r="210" fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1.5"/>
+  <circle cx="618" cy="470" r="190" fill="url(#glow)" opacity="0.5"/>
+
+  <!-- brand mark -->
+  <rect x="72" y="56" width="58" height="58" rx="16" fill="url(#tile)" stroke="#FFFFFF" stroke-opacity="0.22"/>
+  <rect x="86" y="73" width="30" height="6" rx="3" fill="#FFFFFF"/>
+  <rect x="86" y="84" width="20" height="6" rx="3" fill="#FFFFFF" opacity="0.82"/>
+  <rect x="86" y="95" width="15" height="6" rx="3" fill="#FFFFFF" opacity="0.64"/>
+  <circle cx="107" cy="98" r="5.6" fill="#FFB020"/>
+
+  <text x="148" y="82" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="19" font-weight="700" letter-spacing="3.5" fill="#FFFFFF" fill-opacity="0.92">DAILY INDUSTRY BRIEF</text>
+  <text x="148" y="108" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15" font-weight="500" letter-spacing="1.5" fill="#FFFFFF" fill-opacity="0.6">开源 · 白标 · MIT License</text>
+
+  <text x="72" y="196" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="72" font-weight="800" letter-spacing="3" fill="#FFFFFF">每日行业简报</text>
+  <text x="74" y="248" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="25" font-weight="500" letter-spacing="1" fill="#FFFFFF" fill-opacity="0.86">自动采集 · 一键成页 · 准点群发 · 换牌即用</text>
+
+  <!-- feature pills -->
+  <g font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="17" font-weight="600" fill="#FFFFFF">
+    <rect x="72" y="292" width="168" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="156" y="319" text-anchor="middle" fill-opacity="0.92">固定链接 H5</text>
+    <rect x="252" y="292" width="206" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="355" y="319" text-anchor="middle" fill-opacity="0.92">每条可点「阅读原文」</text>
+    <rect x="470" y="292" width="290" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="615" y="319" text-anchor="middle" fill-opacity="0.92">企业微信 · 飞书 · 个人微信</text>
+  </g>
+
+  <text x="74" y="424" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="17" font-weight="500" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.55">每天 3 分钟，读懂行业风向　·　MIT Open Source</text>
+
+  <!-- phone mock -->
+  <g>
+    <rect x="888" y="44" width="312" height="410" rx="30" fill="#0A1030" fill-opacity="0.55"/>
+    <rect x="898" y="40" width="300" height="404" rx="26" fill="#F2F4FA"/>
+    <rect x="910" y="52" width="276" height="128" rx="16" fill="url(#mini)"/>
+    <circle cx="1150" cy="74" r="34" fill="#FFFFFF" fill-opacity="0.08"/>
+    <rect x="927" y="72" width="24" height="24" rx="7" fill="#FFFFFF" fill-opacity="0.16"/>
+    <rect x="934" y="79" width="11" height="3" rx="1.5" fill="#FFFFFF"/>
+    <rect x="934" y="85" width="7" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.8"/>
+    <circle cx="947" cy="86" r="2.2" fill="#FFB020"/>
+    <rect x="959" y="80" width="86" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.5"/>
+    <rect x="927" y="108" width="96" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.20"/>
+    <rect x="927" y="131" width="164" height="17" rx="5" fill="#FFFFFF" fill-opacity="0.94"/>
+    <rect x="927" y="155" width="112" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.45"/>
+
+    <!-- mini card 1 -->
+    <rect x="910" y="192" width="276" height="104" rx="14" fill="#FFFFFF" stroke="#E3E8F4"/>
+    <rect x="926" y="208" width="38" height="14" rx="4" fill="#3D5AFE" fill-opacity="0.12"/>
+    <rect x="970" y="211" width="52" height="8" rx="4" fill="#D5DBEA"/>
+    <rect x="926" y="232" width="222" height="11" rx="5" fill="#1B2440"/>
+    <rect x="926" y="249" width="176" height="11" rx="5" fill="#1B2440"/>
+    <rect x="926" y="271" width="56" height="17" rx="8.5" fill="#3D5AFE"/>
+    <rect x="936" y="278" width="36" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.9"/>
+
+    <!-- mini card 2 -->
+    <rect x="910" y="306" width="276" height="104" rx="14" fill="#FFFFFF" stroke="#E3E8F4"/>
+    <rect x="926" y="322" width="38" height="14" rx="4" fill="#3D5AFE" fill-opacity="0.12"/>
+    <rect x="970" y="325" width="64" height="8" rx="4" fill="#D5DBEA"/>
+    <rect x="926" y="346" width="204" height="11" rx="5" fill="#1B2440"/>
+    <rect x="926" y="363" width="150" height="11" rx="5" fill="#1B2440"/>
+    <rect x="926" y="385" width="56" height="17" rx="8.5" fill="#3D5AFE"/>
+    <rect x="936" y="392" width="36" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.9"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+# ---- 本地私有配置（绝不提交，含 Webhook 密钥）----
+config.json
+brand.json
+.env
+
+# ---- 每日运行产物 ----
+digest/
+*.log
+
+# ---- 临时预览 / 缓存 ----
+docs/_*.html
+docs/_*.png
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---- 系统 / 编辑器 ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
