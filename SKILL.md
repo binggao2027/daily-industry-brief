@@ -1,6 +1,13 @@
 ---
 name: daily-industry-brief
+display_name: 每日行业简报
+display_name_en: Daily Industry Brief
 description: 每日行业简报（开源白标，MIT）：自动检索当天行业资讯，生成带「阅读原文」按钮的品牌化 H5 简报页，发布为固定链接，并每天定时推送到企业微信群、飞书群、个人微信群。当用户提到每日简报、行业简报、行业早报、每日资讯、新闻简报、行业动态汇总、资讯推送、给群里发简报、每日播报、白标简报页，或想搭建 / 换品牌 / 换行业 / 改推送时间 / 接入企业微信、飞书、个人微信群时使用本技能。
+description_zh: 自动检索行业资讯，生成带「阅读原文」按钮的品牌化 H5 简报页并定时推送到企业微信、飞书或个人微信群；适用于每日简报、行业资讯汇总、白标简报页等需求。
+description_en: Collects daily industry news, renders a branded H5 brief with clickable source links, publishes a fixed URL, and schedules delivery to WeCom, Feishu, or personal WeChat groups.
+version: 0.1.0
+author: LANGCHE
+agent_created: true
 ---
 
 # 每日行业简报 · daily-industry-brief
