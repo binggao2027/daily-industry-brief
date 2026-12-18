@@ -1,5 +1,5 @@
 ---
-name: daily-industry-brief
+name: daily-industry-brief-langche
 display_name: 每日行业简报 · LANGCHE
 display_name_en: Daily Industry Brief - LANGCHE
 description: 每日行业简报（开源白标，MIT）：自动检索当天行业资讯，生成带「阅读原文」按钮的品牌化 H5 简报页，发布为固定链接，并每天定时推送到企业微信群、飞书群、个人微信群。当用户提到每日简报、行业简报、行业早报、每日资讯、新闻简报、行业动态汇总、资讯推送、给群里发简报、每日播报、白标简报页，或想搭建 / 换品牌 / 换行业 / 改推送时间 / 接入企业微信、飞书、个人微信群时使用本技能。
@@ -51,7 +51,7 @@ agent_created: true
 4. **试跑首期**：按「场景 B」生成今天一期并发布，拿到固定链接。
 5. **装定时**：
    - 生成：用 `automation_update`（mode=create，scheduleType=recurring，`rrule` 用 `FREQ=DAILY;BYHOUR=H;BYMINUTE=M` 对应 `schedule.generate`，状态 ACTIVE）建一个 WorkBuddy 自动化，提示词：
-     > 执行技能 daily-industry-brief 的场景 B：按当前工作区的 config.json 生成今天的行业简报并发布到固定链接，完成后**不要发送**。
+     > 执行技能 daily-industry-brief-langche 的场景 B：按当前工作区的 config.json 生成今天的行业简报并发布到固定链接，完成后**不要发送**。
      把任务 id 记入 `config.json` 的可选字段 `automation.generate_task_id`。
    - 发送（零模型）：Windows 运行
      `powershell -ExecutionPolicy Bypass -File "<skill>\scripts\setup_schedule.ps1" -HomeDir "<HOME 绝对路径>"`
